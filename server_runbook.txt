@@ -1,0 +1,10 @@
+IT OPERATIONS RUNBOOK 2026
+
+ERROR CODE 500 (Internal Server Error):
+This indicates a critical process failure. Protocol requires an immediate restart of the instance.
+
+ERROR CODE 404 (Not Found):
+This is usually a configuration or DNS issue. Do not restart. Check load balancer paths.
+
+ERROR CODE 503 (Service Unavailable):
+The server is overloaded. Protocol requires scaling up resources or a rolling restart.
