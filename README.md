@@ -11,4 +11,4 @@ This project builds an automated Cloud Operations Agent using **Amazon Bedrock**
 
 ## Capabilities
 1. **Diagnostic RAG:** Queries `server_runbook.txt` to identify protocols for specific HTTP error codes.
-2. **Autonomous Remediation:** The Agent triggers `lambda_function.py` to restart servers when the protocol dictates (e.g., Error 500).
+2. **Autonomous Remediation:** The Agent triggers `lambda_function.py` to restart servers when the protocol dictates (e.g., Error 500).<img width="2816" height="1536" alt="Gemini_Generated_Image_y23cc8y23cc8y23c" src="https://github.com/user-attachments/assets/7830db47-bbf0-44a3-8ee5-52b78b7c298e" />
